@@ -1,0 +1,15 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    { "idx": 0, "version": "7", "when": 1795996800000, "tag": "0000_core", "breakpoints": false },
+    { "idx": 1, "version": "7", "when": 1796083200000, "tag": "0001_ingress", "breakpoints": false },
+    { "idx": 2, "version": "7", "when": 1796083200001, "tag": "0002_delivery", "breakpoints": false },
+    { "idx": 3, "version": "7", "when": 1796083200002, "tag": "0003_sessions", "breakpoints": false },
+    { "idx": 4, "version": "7", "when": 1796083200003, "tag": "0004_worker_health", "breakpoints": false },
+    { "idx": 5, "version": "7", "when": 1796083200004, "tag": "0005_signup", "breakpoints": false },
+    { "idx": 6, "version": "7", "when": 1796083200005, "tag": "0006_plans", "breakpoints": false },
+    { "idx": 7, "version": "7", "when": 1796083200006, "tag": "0007_billing", "breakpoints": false },
+    { "idx": 8, "version": "7", "when": 1796083200007, "tag": "0008_phone_sms", "breakpoints": false }
+  ]
+}

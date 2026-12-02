@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+
+**
+!Dockerfile
+!LICENSE
+!package.json
+!package-lock.json
+!tsconfig.json
+!vite.config.ts
+!src/
+!src/**
+!web/
+!web/**
+!docs/
+!docs/**
+!migrations/
+!migrations/**
+**/.env
+**/.env.*
+**/*.dump

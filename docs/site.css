@@ -1,0 +1,19 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+
+:root { color: #202925; background: #f6f7f5; font: 16px/1.6 Inter, system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #205843; }
+header { display: flex; justify-content: space-between; gap: 12px; padding: 18px max(20px, calc((100% - 1120px) / 2)); background: #eaf0e9; }
+header a { font-weight: 720; text-decoration: none; }
+.layout { max-width: 1160px; margin: auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 28px 20px; }
+nav ul { padding: 0; list-style: none; }
+nav a { display: block; padding: 5px 8px; border-radius: 6px; text-decoration: none; }
+nav a[aria-current] { background: #dcebdc; font-weight: 650; }
+main { max-width: 780px; min-width: 0; }
+h1 { line-height: 1.15; font-size: clamp(1.7rem, 3vw, 2.45rem); letter-spacing: -.05em; }
+pre { overflow: auto; border-radius: 8px; background: #222d27; color: #f5faf2; padding: 14px; }
+code { overflow-wrap: anywhere; }
+table { border-collapse: collapse; }
+th, td { padding: 7px; border-bottom: 1px solid #dce3db; text-align: left; vertical-align: top; }
+@media (max-width: 700px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 10px; } nav ul { display: flex; flex-wrap: wrap; } }

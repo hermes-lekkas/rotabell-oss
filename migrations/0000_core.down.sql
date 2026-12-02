@@ -1,0 +1,22 @@
+-- SPDX-License-Identifier: AGPL-3.0-only
+
+DROP TABLE pending_actions;
+DROP TABLE delivery_attempts;
+DROP TABLE notifications;
+DROP TABLE incident_events;
+DROP TABLE alerts;
+DROP TABLE incidents;
+DROP TABLE integration_keys;
+DROP TABLE services;
+DROP TABLE policy_targets;
+DROP TABLE policy_steps;
+DROP TABLE escalation_policies;
+DROP TABLE schedule_overrides;
+DROP TABLE schedule_rotation_members;
+DROP TABLE schedule_layers;
+DROP TABLE schedules;
+DROP TABLE contact_methods;
+DROP TABLE team_members;
+DROP TABLE users;
+DROP TABLE teams;
+DROP TABLE organizations;

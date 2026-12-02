@@ -1,0 +1,12 @@
+{
+  "users": [{"id":"UONE","email":"alex@example.test"},{"id":"UTWO","email":"bea@example.test"}],
+  "schedules": [{"id":"SOPS","name":"Grafana primary","type":"calendar","time_zone":"Europe/Athens","shifts":["OROTA"]}],
+  "shifts": [{"id":"OROTA","type":"rolling_users","start":"2026-11-30T09:00:00","frequency":"weekly","interval":1,"duration":604800,"rolling_users":[["UONE"],["UTWO"]]}],
+  "chains": [{"id":"COPS","name":"Grafana escalation"},{"id":"CBAD","name":"Grafana conditional chain"}],
+  "steps": [
+    {"escalation_chain_id":"COPS","position":0,"type":"notify_on_call_from_schedule","notify_on_call_from_schedule":"SOPS"},
+    {"escalation_chain_id":"COPS","position":1,"type":"wait","duration":300},
+    {"escalation_chain_id":"COPS","position":2,"type":"notify_persons","persons_to_notify":["UTWO"]},
+    {"escalation_chain_id":"CBAD","position":0,"type":"trigger_webhook"}
+  ]
+}

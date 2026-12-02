@@ -1,0 +1,9 @@
+{
+  "schedules": [{"id":"ops-schedule","name":"Opsgenie primary","timezone":"Europe/Athens","enabled":true,"rotations":[
+    {"type":"weekly","length":1,"startDate":"2026-11-30T07:00:00Z","participants":[{"type":"user","username":"alex@example.test"},{"type":"user","username":"bea@example.test"}]}
+  ]}],
+  "escalations": [{"name":"Opsgenie escalation","rules":[
+    {"condition":"if-not-acked","notifyType":"default","delay":{"timeAmount":0,"timeUnit":"minutes"},"recipient":{"type":"schedule","id":"ops-schedule"}},
+    {"condition":"if-not-acked","notifyType":"default","delay":{"timeAmount":5,"timeUnit":"minutes"},"recipient":{"type":"user","username":"bea@example.test"}}
+  ],"repeat":{"waitInterval":20,"count":1,"resetRecipientStates":false,"closeAlertAfterAll":false}}]
+}
